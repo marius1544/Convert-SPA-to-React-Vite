@@ -1,0 +1,12 @@
+{
+  "name": "spa-converter",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "readfolder.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^42.4.0"
+  }
+}
