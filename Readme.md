@@ -1,4 +1,10 @@
-npm install election
-npm start
-choose folder
-npm create vite@latest test-prosjekt -- --template react
+#  Start prosjektet
+
+1. Installer dependencies:
+   npm install electron
+
+2. Start appen:
+   npm start
+
+3. Når appen åpner:
+   → Velg en mappe med din SPA
